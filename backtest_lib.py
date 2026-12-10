@@ -812,8 +812,9 @@ def run_backtest(
         )
         backtest_statistics.reset()
 
-        if backtest_config["generate_backtest_report_page"]:
-            open_backtest_report_page(
-                symbol=symbol,
-                backtest_engine=backtest_engine
-            )
+        # TODO this logic is broken and the naming does not match the function/or is not used elsewhere
+        # if backtest_config["generate_backtest_report_page"]:
+        #     open_backtest_report_page(
+        #         symbol=symbol,
+        #         backtest_engine=backtest_engine
+        #     )
